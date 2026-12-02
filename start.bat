@@ -1,0 +1,1 @@
+python ascii_video.py "C:\Users\sfx26\Downloads\snaptik_7705152742423039254_v3.mp4" --color
