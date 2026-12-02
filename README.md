@@ -5,14 +5,16 @@ A simple tool that converts videos into ASCII art and displays them directly in 
 ## How to Use
 
 1. Place any video you want in the project folder.
-2. Run `start.bat`.
-3. The program will automatically convert your video into ASCII characters.
-4. Enjoy watching your video directly in CMD!
+2. Copy the path of the video and paste it in `start.bat`.
+3. Run `start.bat`.
+4. The program will automatically convert your video into ASCII characters.
+5. Enjoy watching your video directly in CMD!
 
 ## Requirements
 
 - Windows
 - A video file
+- Python
 - Command Prompt (CMD)
 
 ## Features
